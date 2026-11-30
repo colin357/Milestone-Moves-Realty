@@ -77,15 +77,15 @@ export default function Header() {
 
           {/* Logo */}
           <Link href="/" className="flex-shrink-0">
-            <div className="relative h-14 w-[260px]">
-              <Image
-                src="/images/cropped-logo-with-kw-on-white-1-2048x964.jpg"
-                alt="Milestone Moves Realty Group"
-                fill
-                style={{ objectFit: "contain", objectPosition: "left center" }}
-                priority
-              />
-            </div>
+            <Image
+              src="/images/milestone-moves-logo.svg"
+              alt="Milestone Moves Realty Group"
+              width={148}
+              height={70}
+              className="h-auto w-[132px] sm:w-[148px]"
+              preload
+              unoptimized
+            />
           </Link>
 
           {/* Desktop Nav */}
