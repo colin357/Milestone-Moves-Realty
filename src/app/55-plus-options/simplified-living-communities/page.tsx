@@ -1,3 +1,4 @@
+import { cityData } from "@/data/cities";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -39,15 +40,6 @@ const communityTypes = [
     bestFor: "Those who want to make one move that covers all future needs",
     priceRange: "$$$$",
   },
-];
-
-const triangleCommunities = [
-  { area: "Apex / Cary", note: "Several established 55+ neighborhoods with clubhouses and strong HOAs. High demand — move fast." },
-  { area: "Raleigh", note: "Diverse options from urban condos to suburban communities. Wide price range." },
-  { area: "Wake Forest", note: "New construction 55+ communities with modern amenities. Growing rapidly." },
-  { area: "Durham", note: "Mix of established and newer communities. Close to Duke Medical." },
-  { area: "Chapel Hill", note: "Premium market. University-adjacent communities with cultural richness." },
-  { area: "Garner & Clayton", note: "More affordable options with improving amenities. Great for value-conscious buyers." },
 ];
 
 const communityQuestions = [
@@ -155,17 +147,21 @@ export default function SimplifiedLivingCommunities() {
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-[#2BB8D3] font-bold tracking-widest text-sm mb-3 uppercase">Where to Look</p>
-            <h2 className="text-3xl font-bold">55+ Communities Across the Triangle</h2>
+            <h2 className="text-3xl font-bold">Browse Communities by City</h2>
+            <p className="text-gray-200 mt-4">Explore 55+ and low-maintenance neighborhoods across the Triangle.</p>
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {triangleCommunities.map((c) => (
-              <div key={c.area} className="bg-white/10 border border-white/10 rounded-2xl p-6 hover:bg-white/15 transition-colors">
-                <h3 className="font-bold text-[#2BB8D3] text-xl mb-2">{c.area}</h3>
-                <p className="text-gray-300 text-sm leading-relaxed">{c.note}</p>
-              </div>
+          <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {Object.entries(cityData).map(([slug, city]) => (
+              <li key={slug}>
+                <Link
+                  href={`/areas/${slug}#communities`}
+                  className="block rounded-2xl border border-white/20 bg-white/10 px-6 py-4 text-lg font-bold text-white hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+                >
+                  {city.name}
+                </Link>
+              </li>
             ))}
-          </div>
-          <p className="text-center text-gray-400 text-sm mt-8">Contact us for specific community recommendations tailored to your budget and lifestyle.</p>
+          </ul>
         </div>
       </section>
 
