@@ -1,4 +1,5 @@
 import PageLayout from "@/components/PageLayout";
+import { livingGuides } from "@/data/living-guides";
 import Link from "next/link";
 
 export const metadata = {
@@ -7,20 +8,7 @@ export const metadata = {
 };
 
 const posts = [
-  {
-    slug: "when-is-the-right-time-to-downsize",
-    title: "When Is the Right Time to Downsize?",
-    date: "April 15, 2025",
-    excerpt: "There&apos;s no universal answer, but there are clear signs that your current home may no longer be serving your best life. Here&apos;s how to know.",
-    tag: "Downsizing",
-  },
-  {
-    slug: "top-55-plus-communities-triangle-nc",
-    title: "Top 55+ Communities in the Triangle, NC",
-    date: "March 28, 2025",
-    excerpt: "From vibrant clubhouses to scenic walking trails, the Triangle offers some of the best active adult communities in the Southeast.",
-    tag: "Communities",
-  },
+  ...livingGuides,
   {
     slug: "what-is-a-cshp-and-why-does-it-matter",
     title: "What Is a CSHP and Why Does It Matter?",
@@ -52,7 +40,7 @@ export default function Blog() {
               <span className="text-gray-500 text-sm">{post.date}</span>
             </div>
             <h2 className="text-xl font-bold text-[#123A5E] mb-2">{post.title}</h2>
-            <p className="text-[#3d3d3d] text-sm leading-relaxed mb-4" dangerouslySetInnerHTML={{ __html: post.excerpt }} />
+            <p className="text-[#3d3d3d] text-sm leading-relaxed mb-4">{post.excerpt}</p>
             <Link href={`/about/blog/${post.slug}`} className="text-[#0A7387] font-bold text-sm hover:underline">
               Read More →
             </Link>

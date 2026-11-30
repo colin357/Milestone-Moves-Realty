@@ -1,3 +1,4 @@
+import { livingGuides } from "@/data/living-guides";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -140,20 +141,13 @@ const testimonials = [
 ];
 
 const blogPosts = [
-  {
-    title: "When Is the Right Time to Downsize?",
-    excerpt: "There's no universal answer — but there are clear signs your current home may no longer be serving your best life.",
-    date: "April 15, 2025",
-    tag: "Downsizing",
-    href: "/about/blog",
-  },
-  {
-    title: "Top 55+ Communities in the Triangle, NC",
-    excerpt: "From vibrant clubhouses to scenic trails, the Triangle offers some of the best active adult communities in the Southeast.",
-    date: "March 28, 2025",
-    tag: "Communities",
-    href: "/about/blog",
-  },
+  ...livingGuides.map(({ slug, title, excerpt, date, tag }) => ({
+    title,
+    excerpt,
+    date,
+    tag,
+    href: `/about/blog/${slug}`,
+  })),
   {
     title: "What Is a CSHP and Why Does It Matter?",
     excerpt: "A Certified Senior Housing Professional brings specialized knowledge that can make a real difference in your transition.",

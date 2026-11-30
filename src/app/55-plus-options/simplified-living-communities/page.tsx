@@ -1,3 +1,4 @@
+import { livingGuides } from "@/data/living-guides";
 import { cityData } from "@/data/cities";
 import Image from "next/image";
 import Link from "next/link";
@@ -11,7 +12,7 @@ const communityTypes = [
   {
     type: "Active Adult (55+)",
     icon: "🏌️",
-    desc: "Age-restricted communities (80% of residents must be 55+) with resort-style amenities, low maintenance, and vibrant social programs.",
+    desc: "Communities with age-based occupancy rules. Ask for the written rules for the home you’re considering, especially if someone under 55 will live with you.",
     amenities: ["Clubhouse & fitness center", "Pool & walking trails", "Pickleball & tennis courts", "On-site activities & clubs", "Lawn maintenance included"],
     bestFor: "Active adults seeking community life and freedom from yard work",
     priceRange: "$$$",
@@ -36,7 +37,7 @@ const communityTypes = [
     type: "Continuing Care / Life Plan",
     icon: "🏥",
     desc: "Communities offering independent living now with a clear path to assisted living or memory care as needs change — all on one campus.",
-    amenities: ["Independent living units", "On-site dining & healthcare", "Transition to higher care guaranteed", "Rich programming", "Peace of mind for families"],
+    amenities: ["Independent living units", "On-site dining & healthcare", "Higher levels of care as outlined in the contract", "Rich programming", "Peace of mind for families"],
     bestFor: "Those who want to make one move that covers all future needs",
     priceRange: "$$$$",
   },
@@ -143,7 +144,7 @@ export default function SimplifiedLivingCommunities() {
       </section>
 
       {/* Triangle communities */}
-      <section className="py-20 px-4 bg-[#123A5E] text-white">
+      <section id="browse-by-city" className="scroll-mt-40 py-20 px-4 bg-[#123A5E] text-white">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <p className="text-[#2BB8D3] font-bold tracking-widest text-sm mb-3 uppercase">Where to Look</p>
@@ -151,7 +152,7 @@ export default function SimplifiedLivingCommunities() {
             <p className="text-gray-200 mt-4">Explore 55+ and low-maintenance neighborhoods across the Triangle.</p>
           </div>
           <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {Object.entries(cityData).map(([slug, city]) => (
+            {Object.entries(cityData).sort(([, first], [, second]) => first.name.localeCompare(second.name)).map(([slug, city]) => (
               <li key={slug}>
                 <Link
                   href={`/areas/${slug}#communities`}
@@ -159,6 +160,22 @@ export default function SimplifiedLivingCommunities() {
                 >
                   {city.name}
                 </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="bg-gray-50 py-14 px-4">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="text-3xl font-bold text-[#123A5E] mb-6">Before You Tour or Decide to Move</h2>
+          <ul className="grid gap-4 sm:grid-cols-2">
+            {livingGuides.map((guide) => (
+              <li key={guide.slug} className="rounded-xl border border-gray-200 bg-white p-5">
+                <Link href={`/about/blog/${guide.slug}`} className="text-lg font-bold text-[#0A7387] underline">
+                  {guide.title}
+                </Link>
+                <p className="text-[#3d3d3d] leading-relaxed mt-2">{guide.excerpt}</p>
               </li>
             ))}
           </ul>

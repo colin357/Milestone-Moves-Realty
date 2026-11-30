@@ -1,6 +1,8 @@
 interface Community {
   name: string;
   description: string;
+  status?: "Resale" | "Coming soon";
+  source?: string;
 }
 
 interface City {
@@ -25,8 +27,26 @@ export const cityData: Record<string, City> = {
         description: "An Epcon neighborhood of attached villas with garages, a clubhouse, a fitness center, a heated pool, and bocce. This community has no age restriction.",
       },
       {
-        name: "Regency at White Oak",
-        description: "A low-maintenance ranch-home neighborhood with a clubhouse, outdoor pool, and fitness center. This community has no age restriction.",
+        name: "Regency at White Oak Creek",
+        description: "A ranch-home neighborhood with a clubhouse and pool. Ask the association for the current occupancy rules for the specific home before you make plans.",
+      },
+      {
+        name: "The Courtyards on Holt",
+        description: "If you want a detached home with your daily living space on one floor, put this established Epcon 55+ neighborhood on your Apex list.",
+        status: "Resale",
+        source: "https://peakengineering.com/portfolio/courtyards-on-holt/",
+      },
+      {
+        name: "The Courtyards at Wimberly",
+        description: "Epcon is planning detached homes with single-level layouts and private courtyards in this 55+ neighborhood.",
+        status: "Coming soon",
+        source: "https://www.55places.com/north-carolina/communities/the-courtyards-at-wimberly",
+      },
+      {
+        name: "The Courtyards at Jacobs Creek",
+        description: "A planned Epcon 55+ neighborhood with single-level living. Ask the builder when floor plans and homesites will be released.",
+        status: "Coming soon",
+        source: "https://www.newhomesource.com/communities/nc/raleigh-durham-chapel-hill-area/apex/builder-epcon-communities-3096",
       },
     ],
   },
@@ -75,6 +95,12 @@ export const cityData: Record<string, City> = {
         name: "The Townes at West Cary",
         description: "An Epcon 55+ townhome community near parks, outdoor recreation, and everyday services.",
       },
+      {
+        name: "The Courtyards at Lochmere",
+        description: "An established Epcon 55+ neighborhood of detached homes. A good one to tour if you want main-level living and prefer to see the actual house before you decide.",
+        status: "Resale",
+        source: "https://www.55places.com/north-carolina/communities/the-courtyards-at-lochmere",
+      },
     ],
   },
   "chapel-hill": {
@@ -117,6 +143,17 @@ export const cityData: Record<string, City> = {
         name: "The Walk at East Village",
         description: "A 55+ community near downtown Clayton with homes arranged around sidewalks and green spaces. Amenities include a clubhouse, pool, walking trails, community gardens, and pickleball.",
       },
+      {
+        name: "Carolina Overlook",
+        description: "This Del Webb 55+ neighborhood offers detached ranch floor plans. Compare the layout you would live in every day with the model home you toured.",
+        source: "https://www.delwebb.com/homes/north-carolina/raleigh/clayton/carolina-overlook-210743/hallmark-passport-701292",
+      },
+      {
+        name: "Forge Creek at Flowers Plantation",
+        description: "A 55+ neighborhood of detached homes within Flowers Plantation. Ask which dues and amenities apply to the specific home you like.",
+        status: "Resale",
+        source: "https://www.55places.com/north-carolina/communities/forge-creek-at-flowers-plantation",
+      },
     ],
   },
   durham: {
@@ -140,6 +177,11 @@ export const cityData: Record<string, City> = {
         name: "Fendol Farms",
         description: "A Lennar 55+ community with single-family homes and amenities including a clubhouse, pool, pickleball, community garden, and walking trails.",
       },
+      {
+        name: "Ovation at Sweetbrier",
+        description: "Mungo offers detached ranch homes and townhomes in this 55+ community. If you want a detached house, ask to see the ranch plans and lots that go with them.",
+        source: "https://www.mungo.com/communities/raleigh-durham/durham/ovation-at-sweetbrier",
+      },
     ],
   },
   garner: {
@@ -154,6 +196,11 @@ export const cityData: Record<string, City> = {
       {
         name: "The Village at Aversboro",
         description: "A 55+ community of low-maintenance single-family homes with attached garages and a clubhouse for activities and gatherings.",
+      },
+      {
+        name: "Auburn Village",
+        description: "A Lennar 55+ neighborhood of detached homes. If outdoor upkeep is driving your move, get the current list of what the HOA handles.",
+        source: "https://www.55places.com/north-carolina/communities/auburn-village",
       },
     ],
   },
@@ -177,6 +224,16 @@ export const cityData: Record<string, City> = {
         name: "Regency at Brier Creek Country Club",
         description: "A neighborhood of low-maintenance brick ranch homes in Brier Creek Country Club. This community has no age restriction. Ask about club membership and amenity access.",
       },
+      {
+        name: "Regency at Auburn Station",
+        description: "A Toll Brothers 55+ community with detached homes and a Raleigh address near Garner. Try the drive to the places you visit routinely before choosing a lot.",
+        source: "https://www.tollbrothers.com/luxury-homes-for-sale/North-Carolina/Regency-at-Auburn-Station",
+      },
+      {
+        name: "Regency at Olde Towne",
+        description: "Detached Toll Brothers homes in a 55+ section of Olde Towne. Ask which amenities are shared with the larger development.",
+        source: "https://www.tollbrothers.com/luxury-homes-for-sale/North-Carolina/Regency-at-Olde-Towne",
+      },
     ],
   },
   "wake-forest": {
@@ -194,7 +251,7 @@ export const cityData: Record<string, City> = {
       },
       {
         name: "The Courtyards at Heritage Grove",
-        description: "An Epcon neighborhood of low-maintenance single-family homes with attached garages. This community has no age restriction.",
+        description: "An Epcon neighborhood of low-maintenance single-family homes with attached garages. Ask the association for the current occupancy rules before you make plans.",
       },
     ],
   },
@@ -206,6 +263,85 @@ export const cityData: Record<string, City> = {
       {
         name: "Sidney Creek",
         description: "DRB Elevate offered homes within the larger Sidney Creek neighborhood near downtown Zebulon. Ask which section a home is in, since eligibility and amenities can vary.",
+      },
+    ],
+  },
+  "fuquay-varina": {
+    name: "Fuquay-Varina",
+    description: "If you’re looking south of Raleigh, compare the homes and daily routines you can build around Fuquay-Varina’s two downtown areas.",
+    highlights: ["Downtown Fuquay and downtown Varina", "Established and newer 55+ neighborhoods"],
+    communities: [
+      {
+        name: "Carolina Gardens by Del Webb",
+        description: "An established 55+ neighborhood of detached homes. With construction complete, you can tour a resale and see how the neighborhood functions today.",
+        status: "Resale",
+        source: "https://www.fuquay-varina.org/1235/Carolina-Gardens",
+      },
+      {
+        name: "Altis at Serenity",
+        description: "Tri Pointe’s 55+ enclave within Serenity offers detached homes. Ask what comes with the Altis neighborhood and what you share with the larger community.",
+        source: "https://serenitylifenc.com/builders/tri-pointe-homes-altis-at-serenity/",
+      },
+    ],
+  },
+  "holly-springs": {
+    name: "Holly Springs",
+    description: "Holly Springs gives you another place to look for main-level living in southwest Wake County. Drive your usual routes and compare the neighborhoods at the same time.",
+    highlights: ["Southwest Wake County", "Detached homes in 55+ communities"],
+    communities: [
+      {
+        name: "Regency at Holly Springs",
+        description: "Toll Brothers offers detached homes in this 55+ community. If the 12 Oaks social membership matters to you, ask what access it includes.",
+        source: "https://www.tollbrothers.com/luxury-homes-for-sale/North-Carolina/Regency-at-Holly-Springs",
+      },
+      {
+        name: "The Courtyards at Holly Grove",
+        description: "This planned 55+ community includes detached homes as well as townhomes. Check with the builder before arranging a visit.",
+        status: "Coming soon",
+        source: "https://mcadamsco.com/projects/courtyards-at-holly-grove",
+      },
+    ],
+  },
+  "pittsboro": {
+    name: "Pittsboro",
+    description: "In Pittsboro, you can compare 55+ neighborhoods within Chatham Park and see how close each one feels to the places you’ll go during an ordinary week.",
+    highlights: ["Historic downtown Pittsboro", "Chatham Park communities"],
+    communities: [
+      {
+        name: "Encore at Chatham Park",
+        description: "A David Weekley 55+ neighborhood in Pittsboro with detached-home options. Ask which plans and amenities are available in the phase you’re considering.",
+        source: "https://www.davidweekleyhomes.com/new-homes/nc/raleigh-durham-chapel-hill/pittsboro/encore-at-chatham-park-classic-series",
+      },
+      {
+        name: "Del Webb at Chatham Park",
+        description: "Detached ranch homes are planned in this 55+ neighborhood. Construction is underway, and the developer anticipates sales in early 2027.",
+        status: "Coming soon",
+        source: "https://chathampark.com/construction-underway-on-del-webb-at-chatham-park-new-home-details-revealed/",
+      },
+    ],
+  },
+  "wendell": {
+    name: "Wendell",
+    description: "If you’re looking east of Raleigh, explore downtown Wendell and the separate neighborhoods within Wendell Falls. Pay attention to which section a home is in.",
+    highlights: ["Eastern Wake County", "Detached resales in Encore at Wendell Falls"],
+    communities: [
+      {
+        name: "Encore at Wendell Falls",
+        description: "David Weekley’s 55+ collection includes detached homes. The developer has sold out of new homes in Encore, so look for resales in that specific section of Wendell Falls.",
+        status: "Resale",
+        source: "https://www.wendellfalls.com/homes/active-adult-55plus-homes/",
+      },
+    ],
+  },
+  "youngsville": {
+    name: "Youngsville",
+    description: "Youngsville is worth a look if you’re open to living north of Wake Forest. Try the drive to your doctors, shops, and favorite people before deciding how far out feels right.",
+    highlights: ["Franklin County", "Near Wake Forest"],
+    communities: [
+      {
+        name: "The Enclave at Hidden Lake",
+        description: "Eastwood’s gated 55+ neighborhood in Franklin County offers detached homes. If you like a larger lot, ask where HOA maintenance stops and yours begins.",
+        source: "https://www.eastwoodhomes.com/raleigh/youngsville/hidden-lake",
       },
     ],
   },

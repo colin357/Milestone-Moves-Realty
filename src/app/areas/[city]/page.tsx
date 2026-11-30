@@ -57,7 +57,13 @@ export default async function CityPage({ params }: PageProps) {
           {data.communities.map((community) => (
             <li key={community.name} className="rounded-xl border border-gray-200 bg-gray-50 p-5">
               <h3 className="text-lg font-bold text-[#123A5E] mb-2">{community.name}</h3>
+              {community.status && <p className="mb-2 font-semibold text-[#0A7387]">{community.status}</p>}
               <p className="text-[#3d3d3d] leading-relaxed">{community.description}</p>
+              {community.source && (
+                <a href={community.source} className="mt-3 inline-block font-semibold text-[#0A7387] underline">
+                  Community details<span className="sr-only"> for {community.name}</span>
+                </a>
+              )}
             </li>
           ))}
         </ul>
