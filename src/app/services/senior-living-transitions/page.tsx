@@ -105,6 +105,7 @@ export default function SeniorLivingTransitions() {
               A senior living move involves far more than choosing a community. We help you manage the many pieces so the
               process feels supported instead of scattered — at a pace that feels respectful.
             </p>
+            <Link href="/moving-playbook" className="inline-block mt-6 text-[#0A7387] font-bold underline underline-offset-4">Explore Our Moving Playbook →</Link>
           </div>
           <ul className="space-y-3">
             {planning.map((p) => (
