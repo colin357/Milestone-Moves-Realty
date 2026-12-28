@@ -2,6 +2,72 @@ export const communityDirectory = "/55-plus-options/simplified-living-communitie
 
 export const livingGuides = [
   {
+  "slug": "aging-in-place-is-your-home-ready",
+  "title": "Aging in Place: Is Your Home Ready for Your Future?",
+  "date": "December 28, 2026",
+  "tag": "Aging in Place",
+  "excerpt": "Wanting to remain in your home and being prepared to remain there are two very different things.",
+  "intro": "When I ask people where they want to live as they grow older, the answer is usually the same: right here, in my own home. I understand. Home represents independence, familiarity, memories and a lifetime of accomplishments. But wanting to remain in your home and being prepared to remain there are two very different things. The question isn't simply whether you want to age in place. It's whether your home, your surroundings and your resources will allow you to do so successfully.",
+  "sections": [
+    {
+      "title": "Your home may be ready for today, but what about tomorrow?",
+      "paragraphs": [
+        "Many of us purchased our homes during a completely different chapter of life. We needed bedrooms for children, large yards, entertaining spaces and plenty of storage.",
+        "Our priorities change as we age, but our houses don't automatically change with us.",
+        "Take a moment to look at your home through a different lens: Could you enter your home without climbing stairs? Could you safely use your bathroom with limited mobility? Could you manage everyday activities if you temporarily needed a walker? Could you maintain your home if you were no longer physically able to do the work yourself?",
+        "These aren't questions reserved for someone in their eighties. They're questions worth asking while you still have the time, energy and resources to make thoughtful decisions."
+      ]
+    },
+    {
+      "title": "Aging in place extends beyond your front door",
+      "paragraphs": [
+        "A safe, accessible home is only one piece of the puzzle.",
+        "The National Institute on Aging encourages older adults to consider future care needs, available services, transportation and financial resources when planning to remain at home.[1]",
+        "What happens if you can no longer drive? How will you get groceries, attend medical appointments or maintain friendships? Who could help you if you became ill?",
+        "Living independently doesn't mean doing everything independently. It means having the right support available when you need it."
+      ]
+    },
+    {
+      "title": "Can you afford to stay?",
+      "paragraphs": [
+        "Many homeowners assume that remaining in their current home is automatically their least expensive option, particularly if their mortgage is paid off.",
+        "However, property taxes, insurance, maintenance, home modifications, transportation and potential in-home care all deserve consideration.",
+        "Understanding these expenses before you need additional assistance gives you the opportunity to compare your options without the pressure of an immediate decision."
+      ]
+    },
+    {
+      "title": "Start preparing before you need to",
+      "paragraphs": [
+        "Simple home modifications, such as improved lighting, secure handrails and properly installed grab bars, can help reduce fall risks.[2] Larger improvements may require more planning, professional guidance and financial investment.",
+        "You don't have to make every modification today. You do need to understand what might be necessary tomorrow.",
+        "Aging in place should be a strategy, not a wish."
+      ]
+    },
+    {
+      "title": "What's your Plan B?",
+      "paragraphs": [
+        "Even the best plans sometimes need to change. A health event, the loss of a spouse or an unexpected financial challenge can alter your circumstances.",
+        "Having an alternative doesn't mean you've given up on staying home. It means you've given yourself choices.",
+        "Through my Empowered Aging educational series and my work with Milestone Moves, I encourage people throughout North Carolina's Triangle region to explore their options long before a move becomes necessary.",
+        "I call it Clarity Before Chaos.",
+        "My goal isn't to convince you to sell your home. It's to help you determine whether staying is the right decision and understand what it will take to make that decision successful.",
+        "If you're beginning to think about your future housing needs, I invite you to schedule a consultation. We can explore your current circumstances, identify potential challenges and begin developing a plan that makes sense for you.",
+        "Because aging in place isn't simply about where you live. It's about how well you can live there."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "1. National Institute on Aging: Aging in Place — Growing Older at Home",
+      "href": "https://www.nia.nih.gov/health/aging-place/aging-place-growing-older-home"
+    },
+    {
+      "label": "2. National Council on Aging: How to Prevent Falls with Home Safety Modifications",
+      "href": "https://www.ncoa.org/article/how-to-prevent-falls-with-home-safety-modifications/"
+    }
+  ]
+},
+  {
     slug: "top-55-plus-communities-triangle-nc",
     title: "Is a 55+ Community Right for You?",
     date: "November 29, 2026",
