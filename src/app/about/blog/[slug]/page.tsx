@@ -41,7 +41,7 @@ export default async function LivingGuide({ params }: PageProps) {
         {guide.sections.map((section) => (
           <section key={section.title}>
             <h2 className="text-2xl font-bold text-[#123A5E] mb-3">{section.title}</h2>
-            {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+            {section.paragraphs.map((paragraph) => <p key={paragraph}>{slug === "aging-in-place-is-your-home-ready" && paragraph.includes("schedule a consultation") ? <>{paragraph.split("schedule a consultation")[0]}<a href="https://calendar.app.google/VoxDyRahxcUi8Bcr8" className="font-bold text-[#0A7387] underline">schedule a consultation</a>{paragraph.split("schedule a consultation")[1]}</> : paragraph}</p>)}
           </section>
         ))}
         <div className="flex flex-wrap gap-4 border-y border-gray-200 py-5">
