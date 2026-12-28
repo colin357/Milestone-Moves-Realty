@@ -26,7 +26,7 @@ const navItems: NavItem[] = [
       { label: "DOWNSIZING TIPS", href: "/55-plus-options/downsizing-tips-for-seniors" },
     ],
   },
-  { label: "MOVING PLAYBOOK", href: "/moving-playbook" },
+  { label: "BLOG", href: "/about/blog" },
   { label: "EMPOWERED AGING", href: "/empowered-aging" },
   { label: "SEMINARS", href: "/seminars" },
   {
@@ -56,7 +56,6 @@ const navItems: NavItem[] = [
       { label: "MEET THE TEAM", href: "/about/meet-the-team" },
       { label: "WHO WE HELP", href: "/who-we-help" },
       { label: "FAQ", href: "/about/faq" },
-      { label: "BLOG", href: "/about/blog" },
       { label: "CONTACT US", href: "/about/contact-us" },
       { label: "REFERRAL PARTNERS", href: "/about/referral-partners" },
       { label: "WHAT IS A CSHP", href: "/about/what-is-a-cshp" },
