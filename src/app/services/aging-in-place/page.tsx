@@ -72,6 +72,7 @@ export default function AgingInPlace() {
             want, for as long as possible. Sometimes the best decision is staying exactly where you are, with the right
             support in place.
           </p>
+          <Link href="/about/blog/aging-in-place-is-your-home-ready" className="inline-block mt-6 text-[#0A7387] font-bold underline underline-offset-4">Read More: Is Your Home Ready for Your Future? →</Link>
         </div>
       </section>
 
