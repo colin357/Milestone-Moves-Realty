@@ -2,6 +2,88 @@ export const communityDirectory = "/55-plus-options/simplified-living-communitie
 
 export const livingGuides = [
   {
+    "slug": "aging-in-place-safety-doesnt-have-to-look-institutional",
+    "title": "Aging in Place: Safety Doesn’t Have to Look Institutional",
+    "date": "December 30, 2026",
+    "tag": "Aging in Place",
+    "excerpt": "Part Two of our Aging in Place series. Small updates for a safer, more comfortable home without sacrificing personal style.",
+    "intro": "One of the things I love about my background in interior design is knowing that functionality and beautiful design can coexist. Somewhere along the way, though, we got the idea that making a home safer meant making it look institutional.\n\nIt doesn't.\n\nYou can make your home safer, more comfortable and easier to live in without sacrificing your personal style or spending a small fortune.\n\nAnd frankly, many of these improvements make sense regardless of your age.",
+    "sections": [
+      {
+        "title": "Let There Be Light",
+        "paragraphs": [
+          "Have you noticed that restaurants seem to be getting darker and the print on menus smaller? I'm convinced there's a conspiracy.",
+          "As we age, we generally need more light to see comfortably. Our homes are no exception.",
+          "Consider adding under-cabinet lighting in the kitchen, improving task lighting where you read or work, and installing motion-activated nightlights along the path from your bedroom to your bathroom.",
+          "Many of these improvements can be accomplished for well under $200.",
+          "Besides, navigating your hallway at two in the morning shouldn't qualify as an Olympic event."
+        ]
+      },
+      {
+        "title": "Give Yourself a Handle",
+        "paragraphs": [
+          "Round doorknobs and small cabinet knobs can become increasingly difficult to use as our grip strength changes.",
+          "Replacing round doorknobs with lever handles and cabinet knobs with larger, easy-to-grip pulls can make everyday tasks considerably easier.",
+          "And while you're at it, consider replacing traditional toggle light switches with rocker-style switches. Have an electrician handle the installation if needed.",
+          "These are small changes that can look intentional, stylish and completely at home with your existing décor."
+        ]
+      },
+      {
+        "title": "Stop Crawling Into Your Cabinets",
+        "paragraphs": [
+          "If retrieving your favorite casserole dish requires getting down on your hands and knees, perhaps it's time to reconsider your kitchen storage.",
+          "Pull-out shelves and drawers bring the contents of your cabinets to you rather than requiring you to go in after them.",
+          "You don't necessarily need an entire kitchen renovation. Start with the cabinets you use most frequently.",
+          "The same principle applies to laundry. If you have a front-loading washer and dryer, compatible manufacturer-approved pedestals may reduce the amount of bending required.",
+          "Your appliances should work for you, not provide your daily exercise program."
+        ]
+      },
+      {
+        "title": "Grab Bars Have Come a Long Way",
+        "paragraphs": [
+          "Let's talk about grab bars.",
+          "If the first thing that comes to mind is a shiny institutional-looking stainless steel bar, it's time to go shopping.",
+          "Today's grab bars come in beautiful finishes, including matte black, brushed nickel, chrome and champagne bronze. Some are designed to coordinate with your bathroom fixtures, while others incorporate shelving or other useful features.",
+          "The important thing is that they are specifically designed to support weight and are properly installed.",
+          "A towel bar is not a grab bar, no matter how firmly you believe in it.",
+          "Installing appropriate support before you need it is far better than scrambling to make changes after a fall or an injury."
+        ]
+      },
+      {
+        "title": "Start Small",
+        "paragraphs": [
+          "You don't have to tackle everything at once.",
+          "Many individual aging-in-place improvements can be made for less than $200, although installation costs and product choices will vary.",
+          "Walk through your home and pay attention to the things that have become a little more inconvenient over the years.",
+          "Where do you need more light? What is difficult to reach? Where would additional support be helpful?",
+          "Those little inconveniences are often clues to what your home may need in the future.",
+          "Aging in place isn't about making your home look like it's prepared for old age. It's about making your home work better for the life you're living today and the life you want to continue living tomorrow.",
+          "Good design doesn't have an age limit."
+        ]
+      },
+      {
+        "title": "Is Your Home Ready for What's Next?",
+        "paragraphs": [
+          "If you're wondering whether your home can continue to meet your needs, I'd be happy to help you explore your options.",
+          "Schedule a consultation with Freda.",
+          "Freda",
+          "Milestone Moves Realty Group | Empowered Aging",
+          "Clarity Before Chaos"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "1. National Institute on Aging: Preventing Falls at Home — Room by Room",
+        "href": "https://www.nia.nih.gov/health/falls-and-falls-prevention/preventing-falls-home-room-room"
+      },
+      {
+        "label": "2. National Institute on Aging: Home Safety Tips for Older Adults",
+        "href": "https://www.nia.nih.gov/health/aging-place/home-safety-tips-older-adults"
+      }
+    ]
+  },
+  {
   "slug": "aging-in-place-is-your-home-ready",
   "title": "Aging in Place: Is Your Home Ready for Your Future?",
   "date": "December 28, 2026",
