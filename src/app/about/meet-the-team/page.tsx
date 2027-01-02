@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export const metadata = {
   title: "Meet the Team | Milestone Moves Realty Group",
-  description: "Meet the Milestone Moves Realty Group team — Freda Hamlett (CSHP), Robin Bodwin, and Heather Walz — your dedicated partners for 55+ real estate in the Triangle, NC.",
+  description: "Meet Freda Hamlett (CSHP, SRES, CAPS), founder of Milestone Moves Realty Group, specializing in later-life transitions in the Triangle, NC.",
 };
 
 const credentials = [
@@ -23,27 +23,13 @@ const team = [
     phone: "919-810-9551",
     photo: "/images/freda-about.jpg",
   },
-  {
-    name: "Robin Bodwin",
-    title: "Realtor",
-    email: "robin@milestonemoves.com",
-    phone: "919-746-3604",
-    photo: "/images/Robin-bodwin-headshot.jpg",
-  },
-  {
-    name: "Heather Walz",
-    title: "Realtor",
-    email: "heather@milestonemoves.com",
-    phone: "919-655-5424",
-    photo: null,
-  },
 ];
 
 const values = [
-  { icon: "🎓", title: "Education First", desc: "Freda believes informed clients make the best decisions. Every consultation begins with listening and teaching — never selling." },
-  { icon: "⏳", title: "Your Timeline", desc: "There's no rush here. Freda works at your pace and never pressures a decision before you're ready." },
-  { icon: "🤝", title: "True Partnership", desc: "Clients aren't transactions. Freda stays in touch long after closing because relationships matter more than commissions." },
-  { icon: "💡", title: "Deep Expertise", desc: "Specialized knowledge of the Triangle's 55+ communities, market trends, and senior housing resources sets Milestone Moves apart." },
+  { icon: "🎓", title: "Education First", desc: "We listen, explain options, and help you make informed decisions about staying, adapting your home, or moving." },
+  { icon: "⏳", title: "Clarity Before Chaos", desc: "We plan ahead, respect your timeline, and protect your independence and dignity. No pressure to move." },
+  { icon: "🤝", title: "Relationships Over Transactions", desc: "Your goals come first. We offer compassionate guidance and coordinate with families and trusted professionals as needed." },
+  { icon: "💡", title: "Experience-Led Guidance", desc: "Specialized real estate, aging-in-place, and senior housing expertise helps you navigate each transition with confidence." },
 ];
 
 const serviceHighlights = [
@@ -117,10 +103,10 @@ export default function MeetTheTeam() {
             <p className="text-[#0A7387] font-bold tracking-widest text-sm mb-3 uppercase">Your Local Team</p>
             <h2 className="text-3xl font-bold text-[#123A5E]">Meet the Milestone Moves Team</h2>
             <p className="text-[#3d3d3d] mt-4 max-w-2xl mx-auto">
-              A dedicated group of Triangle real estate professionals — here to guide you with care, clarity, and confidence.
+              Personalized guidance for older adults and families throughout the Triangle.
             </p>
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
+          <div className="grid grid-cols-1 gap-8 max-w-sm mx-auto">
             {team.map((member) => (
               <div key={member.name} className="bg-white rounded-2xl p-8 text-center shadow-sm">
                 {/* Photo or initial monogram */}
